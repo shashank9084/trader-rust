@@ -480,8 +480,8 @@ impl RustQEMSimplifier {
 
         let out_idx: Vec<i32> = out_i.iter().map(|&x| x as i32).collect();
         let mut dict = VarDictionary::new();
-        dict.set("vertices", to_packed_v(&out_v));
-        dict.set("indices", PackedInt32Array::from(out_idx.as_slice()));
+        dict.set("vertices",&to_packed_v(&out_v));
+        dict.set("indices",&PackedInt32Array::from(out_idx.as_slice()));
         dict
     }
 
