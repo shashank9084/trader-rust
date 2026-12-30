@@ -1,6 +1,13 @@
 
 use godot::prelude::*;
 
+
+struct TraderRust;
+
+#[gdextension]
+unsafe impl ExtensionLibrary for TraderRust {}
+
+
 #[derive(GodotClass)]
 #[class(init, base=RefCounted)]
 pub struct RustMaths;
